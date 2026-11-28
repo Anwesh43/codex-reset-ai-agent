@@ -42,6 +42,5 @@ def getTools():
     tools.append(juice)
     tools.append(forecast)
     tools.append(usageReference)
-    tools.append(effortEvidence)
     tools.append(statusHistory)
     return list(set(tools))
