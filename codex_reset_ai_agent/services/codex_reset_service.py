@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 from typing import List, Dict 
 load_dotenv()
 
-class CodexRegexService:
+class CodexResetService:
     def __init__(self):
         self.client = BaseHTTPClient(baseURL=os.environ["CODEX_RESET_BASE_URL"])
 
