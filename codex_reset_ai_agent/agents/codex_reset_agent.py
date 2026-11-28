@@ -1,4 +1,4 @@
-from pydantic_ai import Agents 
+from pydantic_ai import Agent
 from tools.codex_reset_tools import getTools 
 from prompts.codex_reset_prompt import SYSTEM_PROMPT
 

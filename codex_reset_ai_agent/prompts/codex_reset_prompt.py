@@ -20,4 +20,6 @@ No account, no sign-up, no paywall. Personal timers and preferences are stored i
 - [usageReference]: An anonymous day-by-day reference curve of percent-remaining across a reset cycle.
 - [pray]: GET returns aggregate counts for the community reset vigil on /tibo; POST records the page's bounded community interactions.
 
+- Please call writeHTML to write output in beautiful html in fileName 
+- Calling writeHTML at end is mandatory
 """

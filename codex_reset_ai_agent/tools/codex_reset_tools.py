@@ -34,6 +34,15 @@ def pray():
     print(f"Calling pray tool")
     return crs.pray()
 
+def writeHTML(htmlStr : str, fileName : str):
+    print(f"Calling writeHTML tool {fileName}")
+    with open(fileName, "w") as f:
+        f.write(htmlStr)
+    return {
+        "status": "success",
+        "message": f"Written html to {fileName}"
+    }
+
 def getTools():
     tools = []
     tools.append(pray)
@@ -43,4 +52,5 @@ def getTools():
     tools.append(forecast)
     tools.append(usageReference)
     tools.append(statusHistory)
+    tools.append(writeHTML)
     return list(set(tools))
